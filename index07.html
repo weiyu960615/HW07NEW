@@ -1,0 +1,75 @@
+https://weiyu0615.free.je/index07.html
+                        <tr>
+                            <th scope="row">綠川水岸</th>
+                            <td>貫穿舊城區的親水景觀步道</td>
+                            <td>河岸綠化景觀與周邊街巷風貌</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">異國美食街</th>
+                            <td>提供道地泰國、越南等南洋料理</td>
+                            <td>傳統道地食材與異國餐飲文化</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <hr>
+            <section id="photo">
+                <h2>四、東協廣場照片</h2>
+                <!-- figure 將圖片與圖說組成一個單位；figcaption 是圖說。 -->
+                <figure>
+                    <!--
+                        img 是空元素，不寫 /img 結束標籤。
+                        src 指定圖片網址；本範例使用外部圖片，需要連線才能載入。
+                        alt 描述照片內容，圖片未載入時或使用螢幕閱讀器時仍可理解。
+                        width 提供圖片尺寸資訊；CSS 的 max-width: 100% 與 height: auto 讓圖片在窄視窗縮小且保持比例。
+                    -->
+                    <img
+                        src="https://travel.taichung.gov.tw/image/31543/1024x768"
+                        alt="台中市中區東協廣場照片"
+                        width="480">
+                    <figcaption>
+                        東協廣場是台中火車站附近的重要地標。
+                        圖片來源：<a href="https://travel.taichung.gov.tw/zh-tw/attractions/intro/73" target="_blank" rel="noopener noreferrer">大玩台中景點頁</a>。
+                    </figcaption>
+                </figure>
+            </section>
+
+            <hr>
+            <section id="video">
+                <h2>五、影音報導</h2>
+                <p>透過下方影片認識東協廣場的異國風情，再比較影片畫面與本文介紹的景點。</p>
+                <!--
+                    iframe 嵌入東協廣場介紹影片。
+                    src 使用 /embed/影片ID，title 描述內容；allowfullscreen 允許全螢幕。
+                    strict-origin-when-cross-origin 讓 HTTP 預覽傳送來源資訊。
+                    請用「HW07_開啟預覽.command」或 Live Server 開啟；file:// 缺少來源時仍可能出現錯誤 153。
+                    更換影片不會解除 YouTube 的來源要求，因此須搭配正確預覽方式。
+                -->
+                <figure>
+                    <iframe
+                        class="video-frame"
+                        width="560"
+                        height="315"
+                        src="https://www.youtube-nocookie.com/embed/luI6Fb2seRQ"
+                        title="東協廣場介紹影片"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                    <figcaption>影片：台中東協廣場介紹影片。</figcaption>
+                </figure>
+                <p><a href="https://youtu.be/luI6Fb2seRQ" target="_blank" rel="noopener noreferrer">在 YouTube 觀看東協廣場介紹影片（另開分頁）</a></p>
+                <p><small>影片為外部作者發布的歷史與景點介紹，現場狀況請以最新官方資訊為準。</small></p>
+                <p><small>本機預覽請使用同資料夾的 <code>HW07_開啟預覽.command</code> 或 Live Server；若直接開啟 HTML 出現錯誤 153，請改用 HTTP 預覽或上方 YouTube 連結。</small></p>
+            </section>
+
+            <!-- 位置地圖是報導的主要資訊，因此用 section；iframe 嵌入外部地圖。 -->
+            <section id="map">
+                <h2>六、位置地圖：找到台中東協廣場</h2>
+                <p>
+                    東協廣場（前身為第一廣場）位於台中市中區，地址為<strong>台中市中區綠川西街 135 號</strong>。
+                    下方地圖標示本文介紹的東協廣場位置，方便讀者對照景點、東南亞美食店家與周邊綠川水岸。
+                </p>
+                <!--
+                    Google 地圖
